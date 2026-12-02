@@ -2,6 +2,7 @@
 title: 'Vue 3 的 props、emit 與元件 v-model'
 description: 'props 與 emits 我覺得是 vue 裡面最讓人困惑的部分，這次稍微整理一下筆記，讓自己有個實作時的依據。'
 pubDate: '2026-12-02'
+heroImage: '../../assets/2026-12-02-props-emit.jpg'
 tags: ['vue','props','emit']
 ---
 
